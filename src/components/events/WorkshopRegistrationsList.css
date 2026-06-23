@@ -1,0 +1,222 @@
+/* WorkshopRegistrationsList.css */
+
+.workshop-registrations-page {
+  padding: 24px;
+  background: #f5f5f5;
+  min-height: 50vh;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  margin: 0;
+  color: #262626;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.page-header p {
+  margin: 8px 0 0 0;
+  color: #8c8c8c;
+  font-size: 1rem;
+}
+
+.workshop-selector {
+  margin-bottom: 24px;
+}
+
+.workshop-select label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.workshop-info h3 {
+  margin: 0 0 8px 0;
+  color: #262626;
+  font-size: 1.2rem;
+}
+
+.workshop-info p {
+  margin: 4px 0;
+  color: #595959;
+  font-size: 0.9rem;
+}
+
+.stats-row {
+  margin-bottom: 24px;
+}
+
+.filters-card {
+  margin-bottom: 24px;
+}
+
+.participant-name {
+  font-weight: 600;
+  color: #262626;
+}
+
+.participant-email {
+  font-size: 0.85rem;
+  color: #8c8c8c;
+  margin-top: 2px;
+}
+
+.registration-details .detail-item {
+  margin-bottom: 16px;
+}
+
+.registration-details .detail-item label {
+  display: block;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 4px;
+}
+
+.registration-details .detail-item span,
+.registration-details .detail-item p {
+  margin: 0;
+  color: #595959;
+}
+
+.registration-details .detail-item p {
+  background: #f8f9fa;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border-left: 3px solid #1890ff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .workshop-registrations-page {
+    padding: 16px;
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .stats-row .ant-col {
+    margin-bottom: 16px;
+  }
+
+  .filters-card .ant-col {
+    margin-bottom: 12px;
+  }
+}
+
+/* Table responsive styles */
+@media (max-width: 1200px) {
+  .workshop-registrations-page .ant-table-wrapper {
+    overflow-x: auto;
+  }
+}
+
+/* Custom badge styles */
+.ant-badge-status-dot {
+  width: 8px;
+  height: 8px;
+}
+
+/* Card hover effects */
+.workshop-registrations-page .ant-card {
+  transition: box-shadow 0.3s ease;
+}
+
+.workshop-registrations-page .ant-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Loading state */
+.workshop-registrations-page .ant-spin-nested-loading {
+  min-height: 200px;
+}
+
+/* Empty state */
+.workshop-registrations-page .ant-empty {
+  padding: 40px 0;
+}
+
+/* Modal styles */
+.workshop-registrations-page .ant-modal-body {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+/* Form styles */
+.workshop-registrations-page .ant-form-item-label > label {
+  font-weight: 500;
+}
+
+/* Action buttons spacing */
+.workshop-registrations-page .ant-space {
+  gap: 8px !important;
+}
+
+/* Export button */
+.workshop-registrations-page .ant-btn-primary[disabled] {
+  background-color: #f5f5f5;
+  border-color: #d9d9d9;
+  color: rgba(0, 0, 0, 0.25);
+}
+
+/* Statistics cards */
+.stats-row .ant-card {
+  text-align: center;
+}
+
+.stats-row .ant-statistic-title {
+  font-size: 0.9rem;
+  color: #8c8c8c;
+}
+
+.stats-row .ant-statistic-content {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* Filter section improvements */
+.filters-card .ant-input-group-wrapper,
+.filters-card .ant-picker,
+.filters-card .ant-select {
+  width: 100%;
+}
+
+/* Table row hover */
+.workshop-registrations-page .ant-table-tbody > tr:hover > td {
+  background: #fafafa;
+}
+
+/* Status badges in table */
+.ant-badge-status-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Participant type tags */
+.ant-tag {
+  border: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Mobile optimizations */
+@media (max-width: 576px) {
+  .workshop-registrations-page .ant-table-thead > tr > th,
+  .workshop-registrations-page .ant-table-tbody > tr > td {
+    padding: 8px 4px;
+    font-size: 0.8rem;
+  }
+
+  .workshop-registrations-page .ant-btn {
+    font-size: 0.8rem;
+  }
+
+  .workshop-registrations-page .ant-tag {
+    font-size: 0.7rem;
+  }
+}

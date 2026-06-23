@@ -1,0 +1,12 @@
+.subscription-dashboard {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.subscription-dashboard h3 {
+  margin-bottom: 10px;
+}
+
+.usage-progress p {
+  margin: 12px 0;
+}

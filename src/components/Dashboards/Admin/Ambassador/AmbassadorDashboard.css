@@ -1,0 +1,158 @@
+.ambassador-container {
+  width: 100%;
+  background: transparent; 
+}
+
+.simple-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.clickable-row {
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.clickable-row:hover {
+  background-color: #fafafa !important;
+}
+
+/* --- Modal Styles --- */
+
+.profile-header.compact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.contact-section.compact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Tighter gap */
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  background-color: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+}
+
+.icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  margin-right: 12px;
+}
+
+.icon-box.small {
+  width: 32px;
+  height: 32px;
+  font-size: 14px;
+}
+
+.icon-box.blue { background-color: #e6f7ff; color: #1890ff; }
+.icon-box.green { background-color: #f6ffed; color: #52c41a; }
+.icon-box.purple { background-color: #f9f0ff; color: #722ed1; }
+
+.info-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0; /* Critical for text-overflow to work in flex items */
+}
+
+.info-text .label {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #8c8c8c;
+  font-weight: 600;
+  margin-bottom: 0px;
+}
+
+.info-text .value {
+  font-size: 13px;
+  color: #262626;
+  font-weight: 500;
+}
+
+/* Truncate long links nicely */
+.text-truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  max-width: 100%;
+}
+
+.link-value {
+  color: #1890ff;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 13px;
+}
+.link-value:hover {
+  text-decoration: underline;
+}
+
+/* Collapse Styling */
+.custom-collapse {
+  background: transparent;
+}
+
+.custom-collapse .ant-collapse-header {
+  padding: 8px 0 !important; /* Reduce padding in accordion headers */
+  font-weight: 500;
+  color: #595959;
+}
+
+.collapse-text {
+  margin: 0;
+  color: #595959;
+  font-size: 13px;
+  line-height: 1.5;
+  padding-left: 24px; /* Indent content slightly */
+}
+
+/* Footer Buttons */
+.modal-footer-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.action-buttons-group {
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 576px) {
+  .simple-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .modal-footer-actions {
+    flex-direction: column-reverse;
+    gap: 8px;
+  }
+
+  .action-buttons-group {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .action-buttons-group button, 
+  .modal-footer-actions > button {
+    width: 100%;
+  }
+}

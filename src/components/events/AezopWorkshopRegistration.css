@@ -1,0 +1,631 @@
+/* AezopWorkshopRegistration.css - MINIMIZED HERO SECTION */
+
+/* Loading States */
+.loading-container {
+  text-align: center;
+  padding: 100px 20px;
+  background: #f8f9fa;
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.loading-container h2 {
+  margin-top: 20px;
+  color: #666;
+  font-weight: 500;
+}
+
+.registration-closed {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  background: #f8f9fa;
+  padding: 20px;
+}
+
+.closed-container {
+  text-align: center;
+  padding: 60px 40px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+  border: 1px solid #e8e8e8;
+}
+
+.closed-container h2 {
+  color: #ff4d4f;
+  margin-bottom: 16px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.closed-container p {
+  color: #666;
+  margin-bottom: 24px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+/* MINIMIZED Hero Section */
+.workshop-hero-modern {
+  position: relative;
+  min-height: 300px; /* Reduced from 80vh */
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.hero-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(ellipse at center, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+}
+
+.hero-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.05;
+}
+
+.hero-container {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px; /* Reduced padding */
+  color: white;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-badges {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.workshop-badge-modern {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  font-size: 0.85rem;
+}
+
+.seats-badge {
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 16px;
+  border: none;
+  font-size: 0.85rem;
+}
+
+.hero-title {
+  font-size: 2.2rem; /* Reduced from 3.5rem */
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f0f0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-description {
+  font-size: 1rem; /* Reduced from 1.3rem */
+  line-height: 1.5;
+  margin-bottom: 25px;
+  opacity: 0.9;
+  max-width: 550px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  min-width: 160px;
+}
+
+.stat-icon {
+  font-size: 20px;
+  color: #fff;
+  opacity: 0.9;
+}
+
+.stat-content {
+  text-align: left;
+  flex: 1;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.stat-subvalue {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  font-weight: 400;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #52c41a, #87d068);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.urgency-alert {
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 10px 15px;
+}
+
+.urgency-alert .ant-alert-message {
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.register-btn {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+  border: none;
+  border-radius: 8px;
+  padding: 0 28px;
+  height: 46px; /* Reduced from 56px */
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(255, 107, 107, 0.4);
+  transition: all 0.2s ease;
+}
+
+.register-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 107, 107, 0.5);
+}
+
+.learn-more-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  border-radius: 8px;
+  padding: 0 24px;
+  height: 46px; /* Reduced from 56px */
+  font-weight: 500;
+  font-size: 1rem;
+  backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+}
+
+.learn-more-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-1px);
+}
+
+.hero-features {
+  display: none; /* Completely removed to save space */
+}
+
+/* Workshop Activities - Also slightly reduced */
+.workshop-activities {
+  padding: 70px 20px; /* Reduced from 100px */
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.activities-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.activities-title {
+  font-size: 2.2rem; /* Reduced from 2.8rem */
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #262626;
+}
+
+.activities-subtitle {
+  font-size: 1rem; /* Reduced from 1.2rem */
+  color: #666;
+  margin-bottom: 40px; /* Reduced from 60px */
+  max-width: 550px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5;
+}
+
+.activities-grid {
+  margin-top: 24px; /* Reduced from 32px */
+}
+
+.activity-card {
+  height: 100%;
+  text-align: center;
+  border-radius: 16px;
+  border: 1px solid #e8e8e8;
+  transition: all 0.3s ease;
+  padding: 24px 20px; /* Reduced padding */
+  background: white;
+}
+
+.activity-card:hover {
+  transform: translateY(-5px); /* Reduced from -8px */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1); /* Reduced shadow */
+  border-color: #667eea;
+}
+
+.activity-icon {
+  font-size: 3rem; /* Reduced from 4rem */
+  margin-bottom: 18px; /* Reduced from 24px */
+  display: block;
+}
+
+.activity-title {
+  font-size: 1.2rem; /* Reduced from 1.4rem */
+  font-weight: 600;
+  margin-bottom: 12px; /* Reduced from 16px */
+  color: #262626;
+}
+
+.activity-description {
+  color: #666;
+  line-height: 1.5;
+  font-size: 0.9rem; /* Reduced from 1rem */
+}
+
+/* Rest of your existing CSS remains the same */
+.workshop-registration-modal .ant-modal-content {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ... rest of your modal, form, and footer styles ... */
+
+/* Responsive Design for minimized hero */
+@media (max-width: 768px) {
+  .workshop-hero-modern {
+    min-height: 350px;
+  }
+  
+  .hero-container {
+    padding: 40px 20px;
+  }
+  
+  .hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .hero-description {
+    font-size: 0.95rem;
+  }
+  
+  .hero-stats {
+    gap: 10px;
+  }
+  
+  .stat-item {
+    min-width: 140px;
+    padding: 12px;
+  }
+  
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .register-btn,
+  .learn-more-btn {
+    width: 100%;
+    max-width: 280px;
+    height: 44px;
+  }
+  
+  .activities-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .workshop-hero-modern {
+    min-height: 300px;
+  }
+  
+  .hero-title {
+    font-size: 1.6rem;
+  }
+  
+  .hero-container {
+    padding: 30px 16px;
+  }
+  
+  .stat-item {
+    min-width: 120px;
+    padding: 10px;
+  }
+  
+  .activities-title {
+    font-size: 1.6rem;
+  }
+}
+
+/* Professional Minimal Footer */
+.registration-footer {
+  background: linear-gradient(135deg, #012b4d 0%, #797006 100%);
+  color: #ffffff;
+  padding: 50px 0 20px;
+  margin-top: 80px;
+  border-top: 1px solid #333;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-content {
+  margin-bottom: 30px;
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.logo-icon {
+  font-size: 1.8rem;
+  color: #667eea;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.brand-name {
+  font-size: 1.6rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.brand-tagline {
+  color: #a0a0a0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+  max-width: 400px;
+  margin: 0;
+}
+
+.footer-actions {
+  flex-shrink: 0;
+}
+
+.footer-register-btn {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+  border: none;
+  border-radius: 8px;
+  height: 48px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+  transition: all 0.3s ease;
+  padding: 0 24px;
+}
+
+.footer-register-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6);
+  background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+}
+
+.footer-divider {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 20px 0;
+  border: none;
+  height: 1px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0 10px;
+}
+
+.footer-copyright {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.copyright-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #a0a0a0;
+  font-size: 0.9rem;
+}
+
+.copyright-icon {
+  font-size: 1.1rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.copyright-content p {
+  margin: 0;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.footer-badge {
+  display: flex;
+  justify-content: center;
+}
+
+.professional-badge {
+  background: rgba(102, 126, 234, 0.1);
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  color: #667eea;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .registration-footer {
+    padding: 40px 0 20px;
+    margin-top: 60px;
+  }
+  
+  .footer-main {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+  }
+  
+  .footer-brand {
+    align-items: center;
+  }
+  
+  .brand-tagline {
+    max-width: none;
+  }
+  
+  .footer-copyright {
+    gap: 12px;
+  }
+  
+  .copyright-content {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    padding: 0 16px;
+  }
+  
+  .footer-register-btn {
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .copyright-content p {
+    font-size: 0.85rem;
+  }
+}
+
+/* Animation for footer appearance */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.registration-footer {
+  animation: fadeInUp 0.6s ease;
+}

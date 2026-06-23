@@ -1,0 +1,127 @@
+/* Tiptap Editor Styles */
+.tiptap {
+  outline: none;
+  min-height: 200px;
+}
+
+.tiptap p {
+  margin: 0 0 1rem 0;
+}
+
+.tiptap ul, .tiptap ol {
+  padding: 0 1rem;
+  margin: 1.25rem 1rem 1.25rem 0.4rem;
+}
+
+.tiptap h1, .tiptap h2, .tiptap h3, .tiptap h4, .tiptap h5, .tiptap h6 {
+  line-height: 1.1;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.tiptap h1 { 
+  font-size: 2.25rem; 
+  color: #1f2937;
+}
+.tiptap h2 { 
+  font-size: 1.875rem; 
+  color: #374151;
+}
+.tiptap h3 { 
+  font-size: 1.5rem; 
+  color: #4b5563;
+}
+.tiptap h4 { 
+  font-size: 1.25rem; 
+  color: #6b7280;
+}
+.tiptap h5 { 
+  font-size: 1.125rem; 
+  color: #6b7280;
+}
+.tiptap h6 { 
+  font-size: 1rem; 
+  color: #6b7280;
+}
+
+.tiptap code {
+  background-color: rgba(97, 97, 97, 0.1);
+  color: #616161;
+  border-radius: 0.25rem;
+  font-size: 0.85rem;
+  padding: 0.1rem 0.2rem;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+}
+
+.tiptap pre {
+  background: #0D0D0D;
+  color: #FFF;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin: 1rem 0;
+  overflow-x: auto;
+}
+
+.tiptap pre code {
+  color: inherit;
+  padding: 0;
+  background: none;
+  font-size: 0.8rem;
+}
+
+.tiptap blockquote {
+  padding-left: 1rem;
+  border-left: 3px solid rgba(13, 13, 13, 0.1);
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: #6b7280;
+}
+
+.tiptap hr {
+  border: none;
+  border-top: 2px solid rgba(13, 13, 13, 0.1);
+  margin: 2rem 0;
+}
+
+.tiptap:focus {
+  border-color: #40a9ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+  outline: 0;
+}
+
+/* Placeholder styling */
+.tiptap p.is-editor-empty:first-child::before {
+  color: #adb5bd;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+  font-style: italic;
+}
+
+/* Font family classes */
+.tiptap .font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+.tiptap .font-arial {
+  font-family: Arial, sans-serif;
+}
+
+.tiptap .font-georgia {
+  font-family: Georgia, serif;
+}
+
+.tiptap .font-times {
+  font-family: 'Times New Roman', serif;
+}
+
+.tiptap .font-courier {
+  font-family: 'Courier New', monospace;
+}
+
+.tiptap .font-verdana {
+  font-family: Verdana, sans-serif;
+}

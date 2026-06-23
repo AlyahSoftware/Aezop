@@ -1,0 +1,39 @@
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../../../../assets/jobhero.png') no-repeat center center/cover;
+  padding: 100px 0;
+  text-align: center;
+  margin:8px;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 10 auto;
+  color: #fff;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 30px;
+  color: #f0f0f0;
+}
+
+.hero-search {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.hero-search .ant-input-search-button {
+  background-color: #1890ff;
+  border-color: #1890ff;
+}
+
+.hero-search .ant-input-search-button:hover {
+  background-color: #40a9ff;
+  border-color: #40a9ff;
+}

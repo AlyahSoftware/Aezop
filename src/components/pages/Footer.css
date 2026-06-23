@@ -1,0 +1,188 @@
+/* Footer Layout */
+.footer {
+   
+    color: rgb(255, 255, 255);
+    padding: 60px 20px;
+    font-family: 'Roboto', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+    z-index: 1;
+    pointer-events: none;
+    animation: glowEffect 8s infinite alternate;
+}
+
+@keyframes glowEffect {
+    from {
+        background: radial-gradient(circle at top, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+    }
+    to {
+        background: radial-gradient(circle at bottom, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+    }
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    z-index: 2;
+    position: relative;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+    text-align: left;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.footer-column h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #fff;
+    font-weight: bold;
+    border-bottom: 2px solid #fff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    line-height: 2;
+}
+
+.footer-column ul li {
+    font-size: 15px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: transform 0.2s, color 0.3s;
+}
+
+.footer-column ul li:hover {
+    color: #fff;
+    transform: translateX(5px);
+}
+
+/* Follow Us Section */
+.footer-follow {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.footer-follow h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.footer-follow ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.footer-follow ul li {
+    font-size: 20px;
+}
+
+.footer-follow ul li a {
+    color: #d1d1d1;
+    text-decoration: none;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.footer-follow ul li a:hover {
+    color: #fff;
+    transform: scale(1.2);
+}
+
+/* Footer Bottom Section */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid rgba(214, 204, 7, 0.3);
+    padding-top: 20px;
+    color: #ffffff;
+    font-size: 14px;
+    z-index: 2;
+    position: relative;
+}
+
+.footer-bottom ul {
+    list-style: none;
+    padding: 0;
+    display: inline-flex;
+    gap: 15px;
+}
+
+.footer-bottom ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.footer-bottom ul li a:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+
+.footer-text {
+    color: rgb(240, 196, 64); /* Dark yellow color */
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 30px;
+    opacity: 0.8; /* Initial opacity */
+    font-family: 'Arial', sans-serif; /* Professional font */
+    letter-spacing: 1px; /* Slightly spaced letters for a clean look */
+    transition: transform 0.3s ease, color 0.3s ease, opacity 0.3s ease, text-shadow 0.3s ease, letter-spacing 0.3s ease;
+  }
+  
+  /* Hover effect */
+  .footer-text:hover {
+    color: rgb(182, 182, 10); /* Lighter yellow color on hover */
+    transform: translateY(-5px) scale(1.1); /* Moves up and slightly enlarges the text */
+    opacity: 1; /* Full opacity when hovered */
+    text-shadow: 0px 4px 10px rgba(212, 184, 68, 0.6); /* Subtle glowing effect */
+    letter-spacing: 2px; /* Slightly wider letter spacing */
+  }
+  
+  /* Underline effect on hover */
+  .footer-text:hover::after {
+    content: ''; /* Creates the underline */
+    display: block;
+    text-align: center;
+    width: -20%;
+    height: 2px;
+    background-color: rgba(255, 204, 0, 1); /* Same color as the text */
+    margin-top: 5px; /* Adds space between the text and the underline */
+  }
+  
+  
